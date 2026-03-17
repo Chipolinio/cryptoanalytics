@@ -64,6 +64,7 @@ venv.bak/
 *.swp
 *.swo
 *~
+*.xml
 
 # macOS
 .DS_Store
